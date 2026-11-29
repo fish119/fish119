@@ -1,10 +1,11 @@
 title: Windows11切换旧版右键菜单
 tags:
+  - windows
 
-- windows
-  categories:
-- 小技巧
-  date: 2022-02-01 10:33:18
+categories:
+  - 小技巧
+  
+date: 2022-02-01 10:33:18
 
 ---
 
