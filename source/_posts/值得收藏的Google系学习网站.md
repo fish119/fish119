@@ -1,10 +1,12 @@
 title: 值得收藏的Google系学习网站
 tags:
-- AI
-- Google
-- categories:
-- 小技巧
-  date: 2026-11-29 11:00:00
+  - AI
+  - Google
+
+categories:
+  - 小技巧
+
+date: 2026-11-29 11:00:00
 
 ---
 
